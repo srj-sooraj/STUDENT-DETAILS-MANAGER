@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Profile</title>
+  <link rel="stylesheet" href="/css/profile.css"/>
+</head>
+<body>
+
+<div class="profile-card">
+  <div class="profile-top">
+    <img id="photo">
+    <h2 id="name"></h2>
+    <span class="tag">Student Profile</span>
+  </div>
+
+  <div class="profile-info">
+    <div><span>Age</span><p id="age"></p></div>
+    <div><span>DOB</span><p id="dob"></p></div>
+    <div><span>Email</span><p id="email"></p></div>
+    <div><span>Address</span><p id="address"></p></div>
+    <div><span>City</span><p id="city"></p></div>
+    <div><span>Phone</span><p id="phone"></p></div>
+    <div><span>Course</span><p id="course"></p></div>
+    <div><span>Reg No</span><p id="reg"></p></div>
+  </div>
+
+  <div class="actions">
+    <button onclick="handleBackClick()">Back</button>
+    <button id="editBtn">Edit</button>
+    <button id="saveBtn" style="display:none;">Save</button>
+    <button id="deleteBtn" class="danger">Delete</button>
+  </div>
+</div>
+
+<script src="/js/profile.js"></script>
+<script src="/js/edit.js"></script>
+</body>
+</html>
